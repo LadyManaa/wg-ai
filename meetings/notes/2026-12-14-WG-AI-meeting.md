@@ -6,17 +6,18 @@
 
 ## Attendance
 
-- Iris Sofia (moderator)
+- Iris Sofia (moderator; chair per WG leadership list)
 - Shauna (AI contribution policy draft author)
-- Austin (co-chair)
+- Astin (leadership member; GitHub: Astin-A)
 - Jonna
 - additional participants (not individually identified)
 
 > Note: the transcript's ASR labels all speakers except Iris Sofia as "Others", so the
 > named attendees above are reconstructed from in-meeting references (e.g. "Austin, do
-> you wanna do it?" — 00:13:12) and may be incomplete. Colin (merged the policy PR) and
-> Nick (Discord status update) are referenced in the discussion but their presence in
-> the call is not confirmed.
+> you wanna do it?" — 00:13:12, where the ASR renders the name as "Austin" for Astin)
+> and may be incomplete. colinb[APMG] (co-chair; merged the policy PR) and Nick (Discord
+> status update) are referenced in the discussion but their presence in the call is not
+> confirmed.
 
 ## Agenda
 
@@ -37,7 +38,7 @@
 
 | # | Action | Owner | Deadline |
 |---|--------|-------|----------|
-| 1 | Open a GitHub issue on the possibility of a game-AI sub-working group (does game AI live under WG-AI or get its own WG?) and post it to Discord for community input | Austin | after this meeting, before the next one (00:13:35, 00:17:07, 00:53:58) |
+| 1 | Open a GitHub issue on the possibility of a game-AI sub-working group (does game AI live under WG-AI or get its own WG?) and post it to Discord for community input | Astin | after this meeting, before the next one (00:13:35, 00:17:07, 00:53:58) |
 | 2 | Submit a rewording PR for policy rule 2 ("Understand what you submit"): recognize knowing your limits / asking a subject-matter expert as acceptable understanding, per Colin's review point | Shauna (policy draft author) | not stated (00:30:44) |
 | 3 | Share the Linux Foundation research paper on AI and open-source development (link) + her AI-agent-generated summary report on those policies (Markdown, with sources — "take with a grain of salt, it's AI-written") into the call chat | Iris Sofia | after the meeting ("I will do that later") (00:21:16–00:22:24) |
 | 4 | Synthesize the Discord-thread policy discussions into the policy GitHub issue | Shauna | ongoing (00:20:18) |
@@ -53,7 +54,7 @@
    - **Keep "WG AI"** — proposed as a deliberately wide umbrella (tooling, game creation, generative AI, LLMs, neural networks, MCP — "nothing is off limits"), and because it lines up with a future "SIG AI" name (00:05:25, 00:08:02).
    - (WGSE "super intelligence" was floated as a joke and not pursued — 00:07:29–00:08:02.)
    The outcome may depend on question 2.
-2. **Where does game AI live?** In WG-AI's scope, or its own (sub-)WG? Note the engine currently has **no AI integrated at all** — only community contributions (00:08:45) — while game AI is expected to integrate generative AI/LLMs more in the future (00:09:38). To be discussed in Austin's issue; if it doesn't fit under WG-AI, it goes to the TSC (00:11:03).
+2. **Where does game AI live?** In WG-AI's scope, or its own (sub-)WG? Note the engine currently has **no AI integrated at all** — only community contributions (00:08:45) — while game AI is expected to integrate generative AI/LLMs more in the future (00:09:38). To be discussed in Astin's issue; if it doesn't fit under WG-AI, it goes to the TSC (00:11:03).
 3. **Foundation legal team's answer** on the policy's legal questions — still outstanding (00:18:44).
 4. **Company-policy clause:** should the policy explicitly state that O3DE rules take precedence over a contributor's employer AI policy? Leaning: LF policy already covers it, so just reference the LF guidance; an indemnity clause idea was also raised (belongs in a wider document). Not committed (00:47:35–00:52:50).
 5. **Principle 1 wording** — proposed to make it more explicit that AI should optimize for **human time and effort**, the most valuable resource in an OSS project (00:41:06).
@@ -95,4 +96,4 @@ Location: main repo under `policy/` (AI contributions draft; link shared in the 
 - Transcript: `transcript.md` in this recording directory — byte-exact copy of the whisrs output (212 timestamped turns, 00:00:00–00:54:31); local Whisper `ggml-large-v3`.
 - Recording: 2026-12-14 19:06 CET, 54:38 (recording id `2026-12-14_1906-2`); media for `meetings/media/` can be pulled from the recording directory (`audio/mic.wav`, `audio/system.wav`).
 - Agenda issue: <https://github.com/o3de/wg-ai/issues/15>
-- Attribution caveat: ASR speaker labels are unreliable for the "Others" cluster; named attributions above follow in-text references (Austin, Shauna/Sean — likely the same person, Colin, Nick, Jonna; "Teksting av Nicolai Winther" marks the live captioning, not an attendee).
+- Attribution caveat: ASR speaker labels are unreliable for the "Others" cluster; named attributions above follow in-text references (Astin — ASR "Austin", Shauna/Sean — likely the same person, Colin, Nick, Jonna; "Teksting av Nicolai Winther" marks the live captioning, not an attendee).
