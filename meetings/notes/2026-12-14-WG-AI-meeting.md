@@ -6,18 +6,16 @@
 
 ## Attendance
 
-- Iris Sofia (moderator; chair per WG leadership list)
+- Iris Sofia (moderator)
+- colinb[APMG]
 - Shauna (AI contribution policy draft author)
-- Astin (leadership member; GitHub: Astin-A)
-- Jonna
+- Astin 
 - additional participants (not individually identified)
 
 > Note: the transcript's ASR labels all speakers except Iris Sofia as "Others", so the
 > named attendees above are reconstructed from in-meeting references (e.g. "Austin, do
 > you wanna do it?" — 00:13:12, where the ASR renders the name as "Austin" for Astin)
-> and may be incomplete. colinb[APMG] (co-chair; merged the policy PR) and Nick (Discord
-> status update) are referenced in the discussion but their presence in the call is not
-> confirmed.
+> and may be incomplete.
 
 ## Agenda
 
@@ -26,7 +24,7 @@
 
 ## Resolutions
 
-1. **Name-change vote postponed.** Motion to delay the WG-rename vote until after the game-AI scope question is resolved: **3 in favor, 0 against** (00:15:55–00:17:07). No name was changed in this meeting; the vote is tabled for the next meeting.
+1. **Name-change vote postponed.** Motion to delay the WG-rename vote until after the game-AI scope question is resolved: **3 in favor, 3 Abstain, 0 against** (00:15:55–00:17:07). No name was changed in this meeting; the vote is tabled for after the sub-group wg-classical AI been fromed.
 2. **The AI contribution policy is the current main focus** of the WG ("the bread and butter") — lots of ideas and input have been coming in, but the group must not drift from the actual deliverable (00:17:25–00:18:36).
 3. **The merged policy draft is an accepted starting point.** Everything in it is up for debate; going forward, changes to the document should be **voted on by the group** (00:23:47–00:25:11).
 4. **Deep policy discussion moves async** — GitHub issue plus organized Discord threads; results get synthesized back into the GitHub issue so everything stays in one place and meeting time is used for decisions (00:19:58–00:21:13).
